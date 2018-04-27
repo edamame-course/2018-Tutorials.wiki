@@ -110,7 +110,7 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast with Dr. Thea Whitman and Jim Tiedje |  | Carriage House Classroom  |
-| 09:00 | _Guest Lecture:_ Informal Q&A  | Jim Tiedje (Michigan State)  | Carriage House Classroom |
+| 09:00 | _Guest Lecture:_ Informal Q&A  with Jim Tiedje, Michigan State University|  | Carriage House Classroom |
 | 10:30 | _Break_  |  | STRETCH  |
-| 10:45 | Course Close Up - [Post-Assessment]() | |  Carriage House Classroom |
+| 10:45 | _Course Close Up:_ [Post-Assessment]() | |  Carriage House Classroom |
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
