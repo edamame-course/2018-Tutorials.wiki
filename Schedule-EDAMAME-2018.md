@@ -54,6 +54,7 @@
 | 10:45 | [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) (Adina Howe) <br> Co-instructor:  Shane | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [Intro R and RStudio](http://germslab.org/datavisualization/index.html) (Talyor)  |  Carriage House Classroom |
+| 14:15 | _Break_  |  Stretch! |
 | 14:30 | [Data visualization (ggplot2)](http://germslab.org/datavisualization/index.html) (Talyor)  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |
 | 17:00 | Office hours (optional) <br> Topic: TBD   | Carriage House Classroom  |
