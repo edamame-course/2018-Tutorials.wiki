@@ -28,7 +28,7 @@
 
 #### <a name="22"></a> Monday 25 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
-| ------------- |:-------------:| :-----:| :-----:|
+| ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | Welcome |  | Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end]() | Ashley | Carriage House Classroom   |
@@ -46,7 +46,7 @@
 
 #### <a name="23"></a> Tuesday 26 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
-| ------------- |:-------------:| :-----:| :-----:|
+| ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) | Adina Shane | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee |
@@ -63,7 +63,7 @@
 
 #### <a name="24"></a>  Wednesday 27 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
-| ------------- |:-------------:| :-----:| :-----:|
+| ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00 | _Tutorial:_ [mothur](https://mothur.org/wiki/EDAMAME) <br> [Slide](http://bit.ly/EDAMAME_mothur_2017) | Pat Schloss  | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
@@ -78,7 +78,7 @@
 
 #### <a name="25"></a> Thursday 28 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
-| ------------- |:-------------:| :-----:| :-----:|
+| ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev2.pdf) <br> [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) | Ashley Shade  | Carriage House Classroom   |
 | 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files) | Stuart Jones  |  Carriage House Classroom |
@@ -92,7 +92,7 @@
 
 #### <a name="26"></a> Friday 29 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
-| ------------- |:-------------:| :-----:| :-----:|
+| ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | _Discussion:_ AMA <br> all instructors | Carriage House Classroom   |
 | 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson and Jared | Carriage House Classroom   |
@@ -108,7 +108,7 @@
 
 #### <a name="27"></a> Saturday 30 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
-| ------------- |:-------------:| :-----:| :-----:|
+| ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast with Dr. Thea Whitman and Jim Tiedje |  | Carriage House Classroom  |
 | 09:00 | _Guest Lecture:_ Informal Q&A  | Jim Tiedje (Michigan State)  | Carriage House Classroom |
 | 10:30 | _Break_  |  | STRETCH  |
