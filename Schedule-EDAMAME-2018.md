@@ -27,8 +27,8 @@
 | 19:00 | Meet & Greet  |    Carriage House Classroom |
 
 #### <a name="22"></a> Monday 25 June 2018
-| Time       | Activity        | Instructor(s) | Location  |
-| ------- |:--------------------------------------------------:| :-------:| :---------------:|
+| Time       | Activity        | Instructor | Location  |
+| ------- |:--------------------------------:| :-------:| :---------------:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | Welcome |  | Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end]() | Ashley | Carriage House Classroom   |
