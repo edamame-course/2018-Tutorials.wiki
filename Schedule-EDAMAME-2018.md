@@ -101,7 +101,7 @@
 | 12:00 | Lunch   | | McCrary Dining Hall   |
 | 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-assembly.md) | Jin <br> Co: Jackson  |Carriage House Classroom   |
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) | Jin <br> Co: Jackson  | Carriage House Classroom   |
-| 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) <br> [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) | Jin <br> Co: Jackson  | Carriage House Classroom   |
+| 15:00 | _Tutorial:_ [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) <br> _Lecture:_ [Slides](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) | Jin <br> Co: Jackson  | Carriage House Classroom   |
 | 16:00 | _Break_  |  | Snacks please |
 | 16:15 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  | Carriage House Classroom |
 | 18:00 | Evening out: TBD |  | Kalamazoo  |
