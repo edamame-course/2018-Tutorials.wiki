@@ -58,7 +58,7 @@
 | 16:00 | Afternoon Break |  | Swim! |
 | 17:00 |  _Office hours (optional):_ TBD    | TBD | Carriage House Classroom  |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
-| 19:00 | _Evening Lecture_: Ashley Shade, Michigan State University |  | Carriage House Classroom   |
+| 19:00 | _Evening Lecture_: Dr. Ashley Shade, Michigan State University |  | Carriage House Classroom   |
 | 20:30 | Evening firepit | | outside Carriage House   |
 
 #### <a name="24"></a>  Wednesday 27 June 2018
@@ -71,7 +71,7 @@
 | 12:00 | Lunch   | | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss  |  Carriage House Classroom |
 | 16:30 | _Break_ |  | Smile! |
-| 17:00 | _Guest Lecture:_ Pat Schloss, University of Michigan |  | Carriage house classroom   |
+| 17:00 | _Guest Lecture:_ Dr. Pat Schloss, University of Michigan |  | Carriage house classroom   |
 | 18:00 | Dinner |  | Carriage house classroom   |
 | 19:00 |  _Office hours (optional):_ TBD   | TBD | Carriage House Classroom |
 | 21:00 | Evening firepit |  | outside Carriage House   |
@@ -87,7 +87,7 @@
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Even more R! | Stuart Jones   | Carriage House Classroom   |
 | 16:00 | Group photo |  | Meet outside Carriage House |
-| 16:15 | _Guest Lecture:_ Stuart Jones, University of Notre Dame |  |Carriage House Classroom  |
+| 16:15 | _Guest Lecture:_ Dr. Stuart Jones, University of Notre Dame |  |Carriage House Classroom  |
 | 18:00 | Evening out: TBD |  | Kalamazoo  |
 
 #### <a name="26"></a> Friday 29 June 2018
@@ -109,7 +109,7 @@
 #### <a name="27"></a> Saturday 30 June 2018
 | Time       | Activity        |  Location  |
 | ------------- |:---------------------:|  :-----:|
-| 08:00 | Breakfast with Dr. Thea Whitman and Jim Tiedje |  Carriage House Classroom  |
+| 08:00 | Breakfast with Thea Whitman and Jim Tiedje |  Carriage House Classroom  |
 | 09:00 | _Guest Lecture:_ Informal Q&A  with Jim Tiedje, Michigan State University | Carriage House Classroom |
 | 10:30 | _Break_  |  STRETCH  |
 | 10:45 | _Course Close Up:_ [Post-Assessment]() |  Carriage House Classroom |
