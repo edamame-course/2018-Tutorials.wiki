@@ -48,7 +48,7 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00     | Breakfast | | McCrary Dining Hall |
-| 09:00 |  [_Tutorial:_ Local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) | Adina <br> Co: Shane | Carriage House Classroom |
+| 09:00 |  _Tutorial:_ [Local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) | Adina <br> Co: Shane | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee |
 | 10:45 | _Tutorial:_ [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina <br> Co: Shane | Carriage House Classroom  |
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
@@ -65,7 +65,7 @@
 | Time | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 09:00 | _Tutorial:_ [mothur](https://mothur.org/wiki/EDAMAME) <br> [Slide](http://bit.ly/EDAMAME_mothur_2017) | Pat Schloss  | Carriage House Classroom |
+| 09:00 | _Lecture:_ [Slides](http://bit.ly/EDAMAME_mothur_2017) <br> _Tutorial:_ [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss  | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss | Carriage House Classroom  |
 | 12:00 | Lunch   | | McCrary Dining Hall   |
