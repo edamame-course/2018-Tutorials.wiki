@@ -32,11 +32,11 @@
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | Welcome |  | Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end]() | Ashley | Carriage House Classroom   |
-| 10:00 | _Lecture:_ [Computing workflows](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) <br> [(Slides)]() | Ashley | Carriage House Classroom   |
+| 10:00 | _Lecture:_ (Slides)]() <br> _Paper:_[Computing workflows](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) | Ashley | Carriage House Classroom   |
 | 10:45 | _Break_  | | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) | Adina | Carriage House Classroom  
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
-| 13:00 | [Shell Tutorial](http://germslab.org/softwarecarpentry/day1.shell/) | Jared <br> Co: Shane |  Carriage House Classroom |
+| 13:00 | _Tutorial:_ [Shell](http://germslab.org/softwarecarpentry/day1.shell/) | Jared <br> Co: Shane |  Carriage House Classroom |
 | 15:30 | _Tutorial:_ [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Adina  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   |   | Frolic in nature  |
 | 17:00 | _Office hours (optional):_ TBD  |  TBD  | Carriage House Classroom  |
@@ -50,11 +50,11 @@
 | 08:00     | Breakfast | | McCrary Dining Hall |
 | 09:00 |  [_Tutorial:_ Local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) | Adina <br> Co: Shane | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee |
-| 10:45 | [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina <br> Co: Shane | Carriage House Classroom  |
+| 10:45 | _Tutorial:_ [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina <br> Co: Shane | Carriage House Classroom  |
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
-| 13:15 | [Intro R and RStudio](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
+| 13:15 | _Tutorial:_ [Intro R and RStudio](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
 | 14:15 | _Break_  |  | Stretch! |
-| 14:30 | [Data visualization ](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
+| 14:30 | _Tutorial:_ [Data visualization ](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
 | 17:00 |  _Office hours (optional):_ TBD    | TBD | Carriage House Classroom  |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
@@ -80,7 +80,7 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev2.pdf) <br> [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) | Ashley  | Carriage House Classroom   |
+| 08:30 | _Lecture_: [Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev2.pdf) <br> _Paper:_[Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) | Ashley  | Carriage House Classroom   |
 | 09:30 | _Tutorial:_ Intro ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files) | Stuart Jones  |  Carriage House Classroom |
 | 10:30 | _Break_  |  |   |
 |10:45 | _Tutorial:_ More R | Stuart Jones | Carriage House Classroom   |
