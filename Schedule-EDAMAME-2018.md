@@ -33,7 +33,7 @@
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome |  Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end]() | Carriage House Classroom   |
-| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  [Lecture](https://github.com/edamame-course/2018-tutorials/blob/master/EDAMAME_computing_workflows.pdf)</br> 
+| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  [Lecture]()</br> 
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) (Adina Howe) </br> TA: TBD   | Carriage House Classroom  
 | 12:00 | Lunch   | McCrary Dining Hall   |
