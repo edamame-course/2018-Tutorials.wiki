@@ -34,7 +34,7 @@
 | 09:00      | Welcome |  Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end]() | Carriage House Classroom   |
 | 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  [Lecture]()</br> 
-| 10:30 | _Break_  | GO OUTSIDE!   |
+| 10:45 | _Break_  | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) (Adina Howe) </br> TA: TBD   | Carriage House Classroom  
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [Shell Tutorial](http://germslab.org/softwarecarpentry/day1.shell/) (Jared Flater) <br> Co-Instructor:  Shane |  Carriage House Classroom |
@@ -71,10 +71,10 @@
 | 10:45 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) (Pat Schloss ) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) (Pat Schloss)  |  Carriage House Classroom |
-| 16:00 | _Guest Lecture:_ Pat Schloss (University of Michigan) | Carriage house classroom   |
-| 17:30 | Break!  | Smile! |
+| 16:30 | _Break_ | Smile! |
+| 17:00 | _Guest Lecture:_ Pat Schloss (University of Michigan) | Carriage house classroom   |
 | 18:00 | Dinner | Carriage house classroom   |
-| 20:00 | Office hours (optional) <br> Topic: TBD  | Carriage House Classroom |
+| 19:00 | Office hours (optional) <br> Topic: TBD  | Carriage House Classroom |
 | 21:00 | Evening firepit | outside Carriage House   |
 
 #### <a name="25"></a> Thursday 28 June 2018
@@ -85,10 +85,9 @@
 | 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files)(Stuart)  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
 |10:45 | _Tutorial:_ More R (Stuart)   | Carriage House Classroom   |
-| 11:45 | Group photo | Meet outside Carriage House |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Even more R! (Stuart)   | Carriage House Classroom   |
-| 16:00 | Break | Relax! |
+| 16:00 | Group photo | Meet outside Carriage House |
 | 16:15 | _Guest Lecture:_ Stuart Jones, University of Notre Dame | Carriage House Classroom  |
 | 18:00 | Evening out: (optional) | Kalamazoo  |
 
@@ -104,10 +103,9 @@
 | 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-assembly.md) (Jin Choi) <br> Co-Instructor Jackson  |Carriage House Classroom   |
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) (Jin Choi) <br> Co-Instructor: Jackson | Carriage House Classroom   |
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) <br> Co-Instructor Jackson | Carriage House Classroom   |
-| 16:00 | Afternoon Break   | Swim! |
-| 18:00 | Dinner  | ??? |
-| 19:00 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  Carriage House Classroom |
-| 20:30 | Evening firepit | outside Carriage House   |
+| 16:00 | _Break_  |  Snacks please |
+| 16:15 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  Carriage House Classroom |
+| 18:00 | Evening out: TBD | Kalamazoo  |
 
 #### <a name="27"></a> Saturday 30 June 2018
 
