@@ -32,7 +32,7 @@
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | Welcome |  | Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end]() | Ashley | Carriage House Classroom   |
-| 10:00 | _Lecture:_ [(Slides)]() <br> _Paper:_ [Computing workflows](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) | Ashley | Carriage House Classroom   |
+| 10:00 | _Lecture:_ [Slides]() <br> _Paper:_ [Computing workflows](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) | Ashley | Carriage House Classroom   |
 | 10:45 | _Break_  | | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) | Adina | Carriage House Classroom  
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
