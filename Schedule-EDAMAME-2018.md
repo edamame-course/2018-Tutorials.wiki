@@ -107,8 +107,8 @@
 | 18:00 | Evening out: TBD |  | Kalamazoo  |
 
 #### <a name="27"></a> Saturday 30 June 2018
-| Time       | Activity        | Instructor(s) | Location  |
-| ------------- |:---------------------:| :-------------:| :-----:|
+| Time       | Activity        |  Location  |
+| ------------- |:---------------------:|  :-----:|
 | 08:00 | Breakfast with Dr. Thea Whitman and Jim Tiedje |  | Carriage House Classroom  |
 | 09:00 | _Guest Lecture:_ Informal Q&A  with Jim Tiedje, Michigan State University|  | Carriage House Classroom |
 | 10:30 | _Break_  |  | STRETCH  |
