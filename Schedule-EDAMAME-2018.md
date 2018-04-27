@@ -39,7 +39,7 @@
 | 13:00 | [Shell Tutorial](http://germslab.org/softwarecarpentry/day1.shell/) | Jared <br> Co: Shane |  Carriage House Classroom |
 | 15:30 | _Tutorial:_ [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Adina  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   |   | Frolic in nature  |
-| 17:00 | Office hours (optional) <br> Topic: TBD  |  TBD  | Carriage House Classroom  |
+| 17:00 | _Office hours (optional):_ TBD  |  TBD  | Carriage House Classroom  |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
 | 19:30 | Lightning get-to-know-you presentations | Students! | Carriage House Classroom   |
 | 20:30 | Evening firepit | | outside Carriage House   |
@@ -56,7 +56,7 @@
 | 14:15 | _Break_  |  | Stretch! |
 | 14:30 | [Data visualization ](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
-| 17:00 | Office hours (optional) <br> Topic: TBD   | TBD | Carriage House Classroom  |
+| 17:00 |  _Office hours (optional):_ TBD    | TBD | Carriage House Classroom  |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
 | 19:00 | _Evening Lecture_: Ashley Shade, Michigan State University |  | Carriage House Classroom   |
 | 20:30 | Evening firepit | | outside Carriage House   |
@@ -73,7 +73,7 @@
 | 16:30 | _Break_ |  | Smile! |
 | 17:00 | _Guest Lecture:_ Pat Schloss (University of Michigan) |  | Carriage house classroom   |
 | 18:00 | Dinner |  | Carriage house classroom   |
-| 19:00 | Office hours (optional) <br> Topic: TBD  | TBD | Carriage House Classroom |
+| 19:00 |  _Office hours (optional):_ TBD   | TBD | Carriage House Classroom |
 | 21:00 | Evening firepit |  | outside Carriage House   |
 
 #### <a name="25"></a> Thursday 28 June 2018
