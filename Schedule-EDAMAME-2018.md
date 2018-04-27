@@ -27,21 +27,22 @@
 | 19:00 | Meet & Greet  |    Carriage House Classroom |
 
 #### <a name="22"></a> Monday 25 June 2018
-| Time       | Activity        | Location  |
-| ------------- |:-------------:| :-----:|
+| Time       | Activity        | Instructor(s) | Location  |
+| ------------- |:-------------:| :-----:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome |  Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end]() | Carriage House Classroom   |
-| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) [(Slides)]() <br> Instructor: Ashley Shade | 10:45 | _Break_  | GO OUTSIDE!   |
-| 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) <br> Instructor: Adina Howe   | Carriage House Classroom  
-| 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | [Shell Tutorial](http://germslab.org/softwarecarpentry/day1.shell/) <br> Instructor: Jared Flater; Co-Instructor:  Shane |  Carriage House Classroom |
-| 15:30 | [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) <br> Instructor: Adina Howe  |  Carriage House Classroom |
-| 16:00 | Afternoon Break   | Frolic in nature  |
-| 17:00 | Office hours (optional) <br> Instructor: TBD;Topic: TBD   | Carriage House Classroom  |
-| 18:00 | Dinner  | McCrary Dining Hall   |
-| 19:30 | Lightning get-to-know-you presentations | Carriage House Classroom   |
-| 20:30 | Evening firepit | outside Carriage House   |
+| 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) [(Slides)]() | <br> Instructor: Ashley | Carriage House Classroom   |
+| 10:45 | _Break_  | | GO OUTSIDE!   |
+| 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) | Adina | Carriage House Classroom  
+| 12:00 | Lunch   |  | McCrary Dining Hall   |
+| 13:00 | [Shell Tutorial](http://germslab.org/softwarecarpentry/day1.shell/) | Jared and Shane |  Carriage House Classroom |
+| 15:30 | [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Adina Howe  |  Carriage House Classroom |
+| 16:00 | Afternoon Break   |   | Frolic in nature  |
+| 17:00 | Office hours (optional) <br> Topic: TBD  | Instructor: TBD  | Carriage House Classroom  |
+| 18:00 | Dinner  |  | McCrary Dining Hall   |
+| 19:30 | Lightning get-to-know-you presentations | Students! | Carriage House Classroom   |
+| 20:30 | Evening firepit | | outside Carriage House   |
 
 #### <a name="23"></a> Tuesday 26 June 2018
 | Time       | Activity        | Location  |
