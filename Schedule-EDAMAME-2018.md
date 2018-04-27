@@ -71,7 +71,7 @@
 | 12:00 | Lunch   | | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss  |  Carriage House Classroom |
 | 16:30 | _Break_ |  | Smile! |
-| 17:00 | _Guest Lecture:_ Pat Schloss (University of Michigan) |  | Carriage house classroom   |
+| 17:00 | _Guest Lecture:_ Pat Schloss, University of Michigan |  | Carriage house classroom   |
 | 18:00 | Dinner |  | Carriage house classroom   |
 | 19:00 |  _Office hours (optional):_ TBD   | TBD | Carriage House Classroom |
 | 21:00 | Evening firepit |  | outside Carriage House   |
@@ -80,8 +80,8 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 08:30 | _Lecture_: [Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev2.pdf) <br> _Paper:_[Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) | Ashley  | Carriage House Classroom   |
-| 09:30 | _Tutorial:_ Intro ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files) | Stuart Jones  |  Carriage House Classroom |
+| 08:30 | _Lecture_: [Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev2.pdf) <br> _Paper:_ [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) | Ashley  | Carriage House Classroom   |
+| 09:30 | _Tutorial:_ [Intro ecological analysis in R](https://github.com/edamame-course/Jones_R_Files) | Stuart Jones  |  Carriage House Classroom |
 | 10:30 | _Break_  |  |   |
 |10:45 | _Tutorial:_ More R | Stuart Jones | Carriage House Classroom   |
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
@@ -101,7 +101,7 @@
 | 12:00 | Lunch   | | McCrary Dining Hall   |
 | 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-assembly.md) | Jin <br> Co: Jackson  |Carriage House Classroom   |
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) | Jin <br> Co: Jackson  | Carriage House Classroom   |
-| 15:00 | _Tutorial:_ [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) <br> _Lecture:_ [Slides](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) | Jin <br> Co: Jackson  | Carriage House Classroom   |
+| 15:00 | _Lecture:_ [Slides](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) <br> _Tutorial:_ [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) | Jin <br> Co: Jackson  | Carriage House Classroom   |
 | 16:00 | _Break_  |  | Snacks please |
 | 16:15 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  | Carriage House Classroom |
 | 18:00 | Evening out: TBD |  | Kalamazoo  |
