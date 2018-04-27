@@ -19,7 +19,8 @@
 * Shane
 
 #### <a name="21"></a> Course notes
-[EDAMAME etherpad](https://public.etherpad-mozilla.org/p/EDAMAME2017)
+[EDAMAME etherpad](https://public.etherpad-mozilla.org/p/EDAMAME2018)
+
 #### <a name="21"></a> Sunday 24 June 2018
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
@@ -39,8 +40,10 @@
 | 13:00 | [Shell Tutorial](http://germslab.org/softwarecarpentry/day1.shell/) (Jared Flater) <br> Co-Instructor:  Shane |  Carriage House Classroom |
 | 15:30 | [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) (Adina Howe)  <br> TA: TBD|  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Frolic in nature  |
+| 17:00 | Office hours (optional) <br> Topic: TBD   | Carriage House Classroom  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 19:30 | Lightning get-to-know-you presentations | Carriage House Classroom   |
+| 20:30 | Evening firepit | outside Carriage House   |
 
 #### <a name="23"></a> Tuesday 26 June 2018
 | Time       | Activity        | Location  |
@@ -52,9 +55,9 @@
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [Data visualization](http://germslab.org/datavisualization/index.html) (Talyor)  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   | Swim! |
+| 17:00 | Office hours (optional) <br> Topic: TBD   | Carriage House Classroom  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 19:00 | _Evening Lecture_: Ashley Shade | Carriage House Classroom   |
-| 19:00 | _Open office hours_: Taylor: [targeted gene assembly from metagenomes](https://github.com/edamame-course/Xander/blob/master/Xander.md) <br> Jackson: [Metagenome-assembled genomes](https://github.com/edamame-course/metagenome_binning/blob/master/binning_tutorial.md)[Jackson's Workflow](https://github.com/ShadeLab/CulturedThermophileMAGs/blob/master/Genome_Binning_Jackson_Notes.md) | Carriage House Classroom   |
 | 20:30 | Evening firepit | outside Carriage House   |
 
 #### <a name="24"></a>  Wednesday 27 June 2018
@@ -66,11 +69,11 @@
 | 10:45 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) (Pat Schloss ) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) (Pat Schloss)  |  Carriage House Classroom |
-| 16:00 | Office hours <br> Topic: TBD | Carriage house classroom   |
+| 16:00 | _Guest Lecture:_ Pat Schloss (University of Michigan) | Carriage house classroom   |
 | 17:30 | Break!  | Smile! |
 | 18:00 | Dinner | Carriage house classroom   |
-| 20:00 | _Guest Lecture:_ Pat Schloss (University of Michigan)   | Carriage House Classroom |
-| 21:30 | Evening firepit | outside Carriage House   |
+| 20:00 | Office hours (optional) <br> Topic: TBD  | Carriage House Classroom |
+| 21:00 | Evening firepit | outside Carriage House   |
 
 #### <a name="25"></a> Thursday 28 June 2018
 | Time       | Activity        | Location  |
@@ -85,8 +88,7 @@
 | 13:15 | _Tutorial:_ Even more R! (Stuart)   | Carriage House Classroom   |
 | 16:00 | Break | Relax! |
 | 16:15 | _Guest Lecture:_ Stuart Jones, University of Notre Dame | Carriage House Classroom  |
-| 17:00 | Dinner | McCrary Dining Hall |
-| 18:00 | Evening out: Bell's (optional) | Kalamazoo  |
+| 18:00 | Evening out: (optional) | Kalamazoo  |
 
 #### <a name="26"></a> Friday 29 June 2018
 | Time       | Activity        | Location  |
@@ -101,15 +103,15 @@
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) (Jin Choi) <br> Co-Instructor: Jackson | Carriage House Classroom   |
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) ; [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf)(Jin Choi) <br> Co-Instructor Jackson | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
-| 17:00 | Dinner  | Kalamazoooooooo |
-| 18:00 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  Carriage House Classroom |
-
+| 18:00 | Dinner  | ??? |
+| 19:00 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  Carriage House Classroom |
+| 20:30 | Evening firepit | outside Carriage House   |
 
 #### <a name="27"></a> Saturday 30 June 2018
 
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
-| 08:00 | Breakfast with Dr. Jim Tiedje | Carriage House Classroom  |
+| 08:00 | Breakfast with Dr. Thea Whitman and Jim Tiedje | Carriage House Classroom  |
 | 09:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State)  |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | Course Close Up - [Post-Assessment]()
