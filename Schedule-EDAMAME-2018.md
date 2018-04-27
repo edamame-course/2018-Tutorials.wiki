@@ -36,7 +36,7 @@
 | 10:45 | _Break_  | | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) | Adina | Carriage House Classroom  
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
-| 13:00 | [Shell Tutorial](http://germslab.org/softwarecarpentry/day1.shell/) | Jared & Shane |  Carriage House Classroom |
+| 13:00 | [Shell Tutorial](http://germslab.org/softwarecarpentry/day1.shell/) | Jared <br> Shane |  Carriage House Classroom |
 | 15:30 | [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Adina  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   |   | Frolic in nature  |
 | 17:00 | Office hours (optional) <br> Topic: TBD  |  TBD  | Carriage House Classroom  |
@@ -47,10 +47,10 @@
 #### <a name="23"></a> Tuesday 26 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
-| 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) | Adina & Shane | Carriage House Classroom |
+| 08:00     | Breakfast | | McCrary Dining Hall |
+| 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) | Adina <br> Shane | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee |
-| 10:45 | [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina & Shane | Carriage House Classroom  |
+| 10:45 | [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina <br> Shane | Carriage House Classroom  |
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
 | 13:15 | [Intro R and RStudio](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
 | 14:15 | _Break_  |  | Stretch! |
@@ -80,7 +80,7 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev2.pdf) <br> [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) | Ashley Shade  | Carriage House Classroom   |
+| 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev2.pdf) <br> [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) | Ashley  | Carriage House Classroom   |
 | 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files) | Stuart Jones  |  Carriage House Classroom |
 | 10:30 | _Break_  |  |   |
 |10:45 | _Tutorial:_ More R | Stuart Jones | Carriage House Classroom   |
@@ -95,13 +95,13 @@
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | _Discussion:_ Ask Me Anything | all instructors | Carriage House Classroom   |
-| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson and Jared | Carriage House Classroom   |
+| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson <br> Jared | Carriage House Classroom   |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
-| 10:45 | _Tutorial:_  [metaG sequencing pre-processing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-sequencing-preprocessing.md) | Jin & Jackson  |Carriage House Classroom   |
+| 10:45 | _Tutorial:_  [metaG sequencing pre-processing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-sequencing-preprocessing.md) | Jin <br> Jackson  |Carriage House Classroom   |
 | 12:00 | Lunch   | | McCrary Dining Hall   |
-| 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-assembly.md) | Jin & Jackson  |Carriage House Classroom   |
-| 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) | Jin and Jackson  | Carriage House Classroom   |
-| 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) <br> [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) | Jin & Jackson  | Carriage House Classroom   |
+| 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-assembly.md) | Jin <br> Jackson  |Carriage House Classroom   |
+| 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) | Jin <br> Jackson  | Carriage House Classroom   |
+| 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) <br> [Slide](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) | Jin <br> Jackson  | Carriage House Classroom   |
 | 16:00 | _Break_  |  | Snacks please |
 | 16:15 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  | Carriage House Classroom |
 | 18:00 | Evening out: TBD |  | Kalamazoo  |
