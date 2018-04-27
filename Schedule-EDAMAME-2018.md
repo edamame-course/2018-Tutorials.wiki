@@ -18,8 +18,7 @@
 * Paul Villanueva
 * Shane
 
-#### <a name="21"></a> Course notes
-[EDAMAME etherpad](https://public.etherpad-mozilla.org/p/EDAMAME2018)
+#### <a name="21"></a> Course notes: [EDAMAME etherpad](https://public.etherpad-mozilla.org/p/EDAMAME2018)
 
 #### <a name="21"></a> Sunday 24 June 2018
 | Time       | Activity        | Location  |
