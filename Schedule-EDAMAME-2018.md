@@ -29,8 +29,8 @@
 #### <a name="22"></a> Monday 25 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:-------------:| :-----:| :-----:|
-| 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00      | Welcome |  Carriage House Classroom |
+| 08:00 | Breakfast |  | McCrary Dining Hall |
+| 09:00      | Welcome |  | Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end]() | Carriage House Classroom   |
 | 10:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) [(Slides)]() | <br> Instructor: Ashley | Carriage House Classroom   |
 | 10:45 | _Break_  | | GO OUTSIDE!   |
@@ -45,8 +45,8 @@
 | 20:30 | Evening firepit | | outside Carriage House   |
 
 #### <a name="23"></a> Tuesday 26 June 2018
-| Time       | Activity        | Location  |
-| ------------- |:-------------:| :-----:|
+| Time       | Activity        | Instructor(s) | Location  |
+| ------------- |:-------------:| :-----:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00 |  [_Tutorials:_ Making and using local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) <br> Instructor: Adina Howe; Co-instructor: Shane | Carriage House Classroom 
 | 10:30 | _Break_  | Tea and coffee |
@@ -62,8 +62,8 @@
 | 20:30 | Evening firepit | outside Carriage House   |
 
 #### <a name="24"></a>  Wednesday 27 June 2018
-| Time       | Activity        | Location  |
-| ------------- |:-------------:| :-----:|
+| Time       | Activity        | Instructor(s) | Location  |
+| ------------- |:-------------:| :-----:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00 | _Tutorial:_ [mothur](https://mothur.org/wiki/EDAMAME) <br> Instructor: Pat Schloss [Slide](http://bit.ly/EDAMAME_mothur_2017) | Carriage House Classroom 
 | 10:30 | _Break_  | Tea and coffee, please   |
@@ -77,8 +77,8 @@
 | 21:00 | Evening firepit | outside Carriage House   |
 
 #### <a name="25"></a> Thursday 28 June 2018
-| Time       | Activity        | Location  |
-| ------------- |:-------------:| :-----:|
+| Time       | Activity        | Instructor(s) | Location  |
+| ------------- |:-------------:| :-----:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2017-tutorials/blob/master/2017_08_10_Shade_Diversity_rev2.pdf) <br> Instructor: Ashley Shade <br> [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) | Carriage House Classroom   |
 | 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files) <br> Instructor: Stuart Jones  |  Carriage House Classroom |
@@ -91,8 +91,8 @@
 | 18:00 | Evening out: (optional) | Kalamazoo  |
 
 #### <a name="26"></a> Friday 29 June 2018
-| Time       | Activity        | Location  |
-| ------------- |:-------------:| :-----:|
+| Time       | Activity        | Instructor(s) | Location  |
+| ------------- |:-------------:| :-----:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | _Discussion:_ AMA <br> all instructors | Carriage House Classroom   |
 | 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) <br> Instructor: Jackson Sorensen; Co-Instructor: Jared | Carriage House Classroom   |
@@ -107,11 +107,10 @@
 | 18:00 | Evening out: TBD | Kalamazoo  |
 
 #### <a name="27"></a> Saturday 30 June 2018
-
-| Time       | Activity        | Location  |
-| ------------- |:-------------:| :-----:|
-| 08:00 | Breakfast with Dr. Thea Whitman and Jim Tiedje | Carriage House Classroom  |
-| 09:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State)  |  Carriage House Classroom |
-| 10:30 | _Break_  | STRETCH  |
-| 10:45 | Course Close Up - [Post-Assessment]()
-| 12:00 | Lunch   | McCrary Dining Hall   |
+| Time       | Activity        | Instructor(s) | Location  |
+| ------------- |:-------------:| :-----:| :-----:|
+| 08:00 | Breakfast with Dr. Thea Whitman and Jim Tiedje |  | Carriage House Classroom  |
+| 09:00 | _Guest Lecture:_ Informal Q&A  | Jim Tiedje (Michigan State)   | Carriage House Classroom |
+| 10:30 | _Break_  |  | STRETCH  |
+| 10:45 | Course Close Up - [Post-Assessment]() | |  Carriage House Classroom |
+| 12:00 | Lunch   |  |McCrary Dining Hall   |
