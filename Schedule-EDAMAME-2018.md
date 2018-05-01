@@ -10,13 +10,14 @@
 
 # Workshop Instructors and TAs
 * Jin Choi
+* Shane Dooley
 * Taylor Dunivin
 * Jared Flater
 * Jaejin Lee
 * Lanying Ma
 * Jackson Sorensen
 * Paul Villanueva
-* Shane
+
 
 #### <a name="21"></a> Course notes: [EDAMAME etherpad](https://public.etherpad-mozilla.org/p/EDAMAME2018)
 
