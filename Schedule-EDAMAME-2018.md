@@ -89,7 +89,10 @@
 | 13:15 | _Tutorial:_ Even more R! | Stuart Jones   | Carriage House Classroom   |
 | 16:00 | Group photo |  | Meet outside Carriage House |
 | 16:15 | _Guest Lecture:_ Dr. Stuart Jones, University of Notre Dame |  |Carriage House Classroom  |
-| 18:00 | Evening out: TBD |  | Kalamazoo  |
+| 17:15 | Afternoon break |  | Volleyball! |
+| 18:00 | Dinner |  | McCrary Dining Hall  |
+| 19:00 |  _Office hours (optional):_ TBD   | TBD | Carriage House Classroom |
+| 21:00 | Evening firepit |  | outside Carriage House   |
 
 #### <a name="26"></a> Friday 29 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
