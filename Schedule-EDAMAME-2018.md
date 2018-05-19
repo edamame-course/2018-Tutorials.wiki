@@ -98,7 +98,7 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 09:00 | _Discussion:_ Ask Me Anything | all instructors | Carriage House Classroom   |
+| 09:00 | _Discussion:_ Sequencing workflows | Adina | Carriage House Classroom   |
 | 10:00 | _Tutorial:_ [tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson <br> Co: Jared | Carriage House Classroom   |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_  [metaG sequencing pre-processing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-metaG-sequencing-preprocessing.md) | Jin <br> Co: Jackson  |Carriage House Classroom   |
