@@ -107,7 +107,7 @@
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-assessing-metagenome-assembly.md) | Jin <br> Co: Jackson  | Carriage House Classroom   |
 | 15:00 | _Lecture:_ [Slides](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) <br> _Tutorial:_ [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2017-08-09-counting-abundance-with-mapped-reads.md) | Jin <br> Co: Jackson  | Carriage House Classroom   |
 | 16:00 | _Break_  |  | Snacks please |
-| 16:15 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  | Carriage House Classroom |
+| 17:00 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  | Carriage House Classroom |
 | 18:00 | Evening out: TBD |  | Kalamazoo  |
 
 #### <a name="27"></a> Saturday 30 June 2018
