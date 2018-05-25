@@ -90,9 +90,9 @@
 | 16:00 | Group photo |  | Meet outside Carriage House |
 | 16:15 | _Guest Lecture:_ Dr. Stuart Jones, University of Notre Dame |  |Carriage House Classroom  |
 | 17:15 | Afternoon break |  | Volleyball! |
-| 18:00 | Dinner |  | McCrary Dining Hall  |
+| 18:00 | Dinner |  | McCrary Dining Hall or Kalamazoo  |
 | 19:00 |  _Office hours (optional):_ TBD   | TBD | Carriage House Classroom |
-| 21:00 | Evening firepit |  | outside Carriage House   |
+| 21:00 | Evening firepit/ Kalamazoo |  |    |
 
 #### <a name="26"></a> Friday 29 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
