@@ -52,10 +52,10 @@
 | 09:00 |  _Tutorial:_ [Local BLAST databases](https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) | Shane <br> Co: Adina | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee |
 | 10:45 | _Tutorial:_ [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina <br> Co: Shane | Carriage House Classroom  |
-| 12:00 | Lunch   |  | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ [Intro R and RStudio](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
-| 14:15 | _Break_  |  | Stretch! |
-| 14:30 | _Tutorial:_ [Data visualization ](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
+| 11:30 | Lunch   |  | McCrary Dining Hall   |
+| 12:45 | _Tutorial:_ [Intro R and RStudio](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
+| 14:00 | _Break_  |  | Stretch! |
+| 14:15 | _Tutorial:_ [Data visualization ](http://germslab.org/datavisualization/index.html) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
 | 17:00 |  _Office hours (optional):_ Metagenomics    | Taylor and Jackson | Carriage House Classroom  |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
@@ -69,8 +69,8 @@
 | 09:00 | _Lecture:_ [Slides](http://bit.ly/EDAMAME_mothur_2017) <br> _Tutorial:_ [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss  | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss | Carriage House Classroom  |
-| 12:00 | Lunch   | | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss  |  Carriage House Classroom |
+| 11:30 | Lunch   | | McCrary Dining Hall   |
+| 12:45 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss  |  Carriage House Classroom |
 | 16:30 | _Break_ |  | Smile! |
 | 17:00 | _Guest Lecture:_ Dr. Pat Schloss, University of Michigan |  | Carriage house classroom   |
 | 18:00 | Dinner |  | Carriage house classroom   |
@@ -85,8 +85,8 @@
 | 09:30 | _Tutorial:_ [Intro ecological analysis in R](https://github.com/edamame-course/Jones_R_Files) | Stuart Jones  |  Carriage House Classroom |
 | 10:30 | _Break_  |  |   |
 |10:45 | _Tutorial:_ More R | Stuart Jones | Carriage House Classroom   |
-| 12:00 | Lunch   |  | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ Even more R! | Stuart Jones   | Carriage House Classroom   |
+| 11:30 | Lunch   |  | McCrary Dining Hall   |
+| 12:45 | _Tutorial:_ Even more R! | Stuart Jones   | Carriage House Classroom   |
 | 16:00 | Group photo |  | Meet outside Carriage House |
 | 16:15 | _Guest Lecture:_ Dr. Stuart Jones, University of Notre Dame |  |Carriage House Classroom  |
 | 17:15 | Afternoon break |  | Volleyball! |
