@@ -99,13 +99,13 @@
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | _Discussion:_ Sequencing workflows | Adina | Carriage House Classroom   |
-| 10:00 | _Tutorial:_ [tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson <br> Co: Jared | Carriage House Classroom   |
+| 10:00 | _Lecture:_ [Slides](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) <br> _Tutorial:_ [tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson <br> Co: Jared | Carriage House Classroom   |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_  [metaG sequencing pre-processing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2018-06-29-metaG-sequencing-preprocessing.md) | Jin <br> Co: Jackson  |Carriage House Classroom   |
 | 12:00 | Lunch   | | McCrary Dining Hall   |
 | 13:00 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2018-06-29-metaG-assembly.md) | Jin <br> Co: Jackson  |Carriage House Classroom   |
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2018-06-29-assessing-metagenome-assembly.md) | Jin <br> Co: Jackson  | Carriage House Classroom   |
-| 15:00 | _Lecture:_ [Slides](https://github.com/edamame-course/Metagenome/blob/master/metagenome_tutorial.pdf) <br> _Tutorial:_ [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2018-06-29-counting-abundance-with-mapped-reads.md) | Jin <br> Co: Jackson  | Carriage House Classroom   |
+| 15:00 | _Tutorial:_ [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2018-06-29-counting-abundance-with-mapped-reads.md) | Jin <br> Co: Jackson  | Carriage House Classroom   |
 | 16:00 | _Break_  |  | Snacks please |
 | 17:00 | _Keynote Speaker:_  Dr. Thea Whitman, University of Wisconsin-Madison  |  | Carriage House Classroom |
 | 18:00 | Evening out: TBD |  | Kalamazoo  |
