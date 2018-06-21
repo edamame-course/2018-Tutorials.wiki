@@ -32,7 +32,7 @@
 | ------- |:--------------------------------:| :-------:| :---------------:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | Welcome |  | Carriage House Classroom |
-| 09:15 | _Assessment_: [Front-end]() | Ashley | Carriage House Classroom   |
+| 09:15 | _Assessment_: [Front-end](https://docs.google.com/forms/d/1xOLvPgXQO4IW9bZI3SPUoF_PFO64f7hCWy6eJT_nvpQ/edit) | Ashley | Carriage House Classroom   |
 | 10:00 | _Lecture:_ [Slides]() <br> _Paper:_ [Computing workflows](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) | Ashley | Carriage House Classroom   |
 | 10:45 | _Break_  | | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) | Adina | Carriage House Classroom  
@@ -116,5 +116,5 @@
 | 08:00 | Breakfast with Thea Whitman |  Carriage House Classroom  |
 | 09:00 | _Guest Lecture:_ Informal Q&A  with Jim Tiedje, Michigan State University | Carriage House Classroom |
 | 10:30 | _Break_  |  STRETCH  |
-| 10:45 | _Course Close Up:_ [Post-Assessment]() |  Carriage House Classroom |
+| 10:45 | _Course Close Up:_ [Post-Assessment](https://docs.google.com/forms/d/1yIhXd2P9rBlLuQmhsw3T7Wh_tXxoJ1rslnergj5gIvo/edit) |  Carriage House Classroom |
 | 12:00 | Lunch   | McCrary Dining Hall   |
