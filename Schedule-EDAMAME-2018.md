@@ -53,7 +53,7 @@
 | 10:30 | _Break_  |  | Tea and coffee |
 | 10:45 | _Tutorial:_ [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina <br> Co: Shane | Carriage House Classroom  |
 | 11:30 | Lunch   |  | McCrary Dining Hall   |
-| 12:45 | _Slides:_ [Using R]() _Tutorial:_ [Intro R and RStudio](https://github.com/edamame-course/2018-Tutorials/blob/master/data_visualization/data_visualization_tutorial.md) | Taylor  |  Carriage House Classroom |
+| 12:45 | _Lecture:_ [Slides]() _Tutorial:_ [Intro R and RStudio](https://github.com/edamame-course/2018-Tutorials/blob/master/data_visualization/data_visualization_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 14:00 | _Break_  |  | Stretch! |
 | 14:15 | _Tutorial:_ [Data visualization ](https://github.com/edamame-course/2018-Tutorials/blob/master/data_visualization/data_visualization_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
