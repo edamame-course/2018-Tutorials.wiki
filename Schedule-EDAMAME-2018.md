@@ -60,7 +60,7 @@
 | 17:00 |  _Office hours (optional):_ Metatranscriptomics    | John | Carriage House Classroom  |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
 | 19:00 | _Evening Lecture_: Dr. Ashley Shade, Michigan State University |  | Carriage House Classroom   |
-| 20:30 | Evening firepit | | outside Carriage House   |
+| 20:00 | Evening firepit | | outside Carriage House   |
 
 #### <a name="24"></a>  Wednesday 27 June 2018
 | Time | Activity        | Instructor(s) | Location  |
