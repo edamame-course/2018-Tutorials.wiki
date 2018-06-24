@@ -33,7 +33,7 @@
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | Welcome |  | Carriage House Classroom |
 | 09:15 | _Assessment_: [Front-end](https://docs.google.com/forms/d/1xOLvPgXQO4IW9bZI3SPUoF_PFO64f7hCWy6eJT_nvpQ/edit) | Ashley | Carriage House Classroom   |
-| 10:00 | _Lecture:_ [Slides](https://github.com/edamame-course/2018-Tutorials/lectures/2018-06-25_Ashley_ComputingWorkflowsForBiologists.pptx) <br> _Paper:_ [Computing workflows](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) | Ashley | Carriage House Classroom   |
+| 10:00 | _Lecture:_ [Slides](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/2018-06-25_Ashley_ComputingWorkflowsForBiologists.pptx) <br> _Paper:_ [Computing workflows](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) | Ashley | Carriage House Classroom   |
 | 10:45 | _Break_  | | GO OUTSIDE!   |
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) | Adina | Carriage House Classroom  
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
