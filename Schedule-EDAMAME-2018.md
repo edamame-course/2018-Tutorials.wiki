@@ -9,6 +9,7 @@
 * [30 June 2018](#27) <br>
 
 # Workshop Instructors and TAs
+* Ashley Shade (Michigan State) and Adina Howe (Iowa State) - The Buck Stops Here, Folks!
 * Jin Choi
 * Shane Dooley
 * Taylor Dunivin
