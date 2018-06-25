@@ -10,14 +10,15 @@
 
 # Workshop Instructors and TAs
 * Ashley Shade (Michigan State) and Adina Howe (Iowa State) - The Buck Stops Here, Folks!
-* Jin Choi
-* Shane Dooley
-* Taylor Dunivin
-* Jared Flater
-* Jaejin Lee
-* Lanying Ma
-* Jackson Sorensen
-* Paul Villanueva
+* Jin Choi, ISU
+* Shane Dooley, ISU
+* Taylor Dunivin, MSU
+* Jared Flater, ISU
+* Jaejin Lee, ISU
+* Lanying Ma, ISU
+* Jackson Sorensen, MSU
+* Paul Villanueva, ISU
+* Tomas Vetrovsky, Czech Academy of Sciences
 
 
 #### <a name="21"></a> Course notes: [EDAMAME etherpad](https://public.etherpad-mozilla.org/p/EDAMAME2018)
