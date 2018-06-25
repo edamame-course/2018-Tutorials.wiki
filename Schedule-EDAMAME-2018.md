@@ -16,6 +16,7 @@
 * Jared Flater, ISU
 * Jaejin Lee, ISU
 * Lanying Ma, ISU
+* Schuyler Smith, ISU
 * Jackson Sorensen, MSU
 * Paul Villanueva, ISU
 * Tomas Vetrovsky, Czech Academy of Sciences
