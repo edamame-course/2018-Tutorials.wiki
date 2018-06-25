@@ -43,7 +43,7 @@
 | 13:00 | _Tutorial:_ [Shell](http://germslab.org/softwarecarpentry/day1.shell/) | Jared <br> Co: Shane |  Carriage House Classroom |
 | 15:30 | _Tutorial:_ [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Adina  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   |   | Frolic in nature  |
-| 17:00 | _Office hours (optional):_ Metagenomics  |  Jackson and Taylor  | Carriage House Classroom  |
+| 17:00 | _Office hours (optional):_ Metagenomics [gene targeted](https://github.com/edamame-course/Xander/blob/master/Xander.md) |  Jackson and Taylor  | Carriage House Classroom  |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
 | 19:30 | Lightning get-to-know-you presentations | Students! | Carriage House Classroom   |
 | 20:30 | Evening firepit | | outside Carriage House   |
