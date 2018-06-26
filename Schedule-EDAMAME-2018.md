@@ -61,7 +61,7 @@
 | 14:00 | _Break_  |  | Stretch! |
 | 14:15 | _Tutorial:_ [Data visualization ](https://github.com/edamame-course/2018-Tutorials/blob/master/data_visualization/data_visualization_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
-| 17:00 |  _Office hours (optional):_ Sequence variants analysis   | Ashley | Carriage House Classroom |
+| 17:00 |  _Office hours (optional):_ Amplicon sequencing  | Ashley | Carriage House Classroom |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
 | 19:00 | _Evening Lecture_: Dr. Ashley Shade, Michigan State University |  | Carriage House Classroom   |
 | 20:00 | Evening firepit | | outside Carriage House   |
@@ -101,6 +101,7 @@
 #### <a name="26"></a> Friday 29 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
+| 07:30 | _Power hour (optional):_  Sequence variants analysis |  | McCrary Dining Hall |
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 09:00 | _Discussion:_ Sequencing workflows | Adina | Carriage House Classroom   |
 | 10:00 | _Tutorial:_ [tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson <br> Co: Jared | Carriage House Classroom   |
