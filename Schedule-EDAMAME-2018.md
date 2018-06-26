@@ -61,7 +61,7 @@
 | 14:00 | _Break_  |  | Stretch! |
 | 14:15 | _Tutorial:_ [Data visualization ](https://github.com/edamame-course/2018-Tutorials/blob/master/data_visualization/data_visualization_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
-| 17:00 |  _Office hours (optional):_ Amplicon sequencing  | Ashley | Carriage House Classroom |
+| 17:00 |  _Office hours (optional):_ Amplicon sequencing  | Tomas | Carriage House Classroom |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
 | 19:00 | _Evening Lecture_: Dr. Ashley Shade, Michigan State University |  | Carriage House Classroom   |
 | 20:00 | Evening firepit | | outside Carriage House   |
