@@ -61,7 +61,7 @@
 | 14:00 | _Break_  |  | Stretch! |
 | 14:15 | _Tutorial:_ [Data visualization ](https://github.com/edamame-course/2018-Tutorials/blob/master/data_visualization/data_visualization_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
-| 17:00 |  _Office hours (optional):_ [Metatranscriptomics](https://github.com/edamame-course/2018-Tutorials/wiki/Bacterial-RNASeq-Analysis)    | John | Carriage House Classroom  |
+| 17:00 |  _Office hours (optional):_ Sequence variants analysis   | Ashley | Carriage House Classroom |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
 | 19:00 | _Evening Lecture_: Dr. Ashley Shade, Michigan State University |  | Carriage House Classroom   |
 | 20:00 | Evening firepit | | outside Carriage House   |
@@ -78,7 +78,7 @@
 | 16:30 | _Break_ |  | Smile! |
 | 17:00 | _Guest Lecture:_ Dr. Pat Schloss, University of Michigan |  | Carriage house classroom   |
 | 18:00 | Dinner |  | Carriage house classroom   |
-| 19:00 |  _Office hours (optional):_ Sequence variants analysis   | Ashley | Carriage House Classroom |
+| 19:00 |  _Office hours (optional):_ [Metatranscriptomics](https://github.com/edamame-course/2018-Tutorials/wiki/Bacterial-RNASeq-Analysis)    | TBD | Carriage House Classroom  |
 | 21:00 | Evening firepit |  | outside Carriage House   |
 
 #### <a name="25"></a> Thursday 28 June 2018
