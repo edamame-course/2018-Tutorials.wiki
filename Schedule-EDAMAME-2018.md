@@ -41,7 +41,7 @@
 | 11:00 | _Tutorial_: [Logging into EC2](http://ec2-tutorials.readthedocs.io/en/latest/index.html) | Adina | Carriage House Classroom  
 | 12:00 | Lunch   |  | McCrary Dining Hall   |
 | 13:00 | _Tutorial:_ [Shell](http://germslab.org/softwarecarpentry/day1.shell/) | Jared <br> Co: Shane |  Carriage House Classroom |
-| 15:30 | _Tutorial:_ [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Adina  |  Carriage House Classroom |
+| 15:30 | _Tutorial:_ [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Paul  |  Carriage House Classroom |
 | 16:00 | Afternoon Break   |   | Frolic in nature  |
 | 17:00 | _Office hours (optional):_ Metagenomics [gene targeted](https://github.com/edamame-course/Xander/blob/master/Xander.md) |  Jackson and Taylor  | Carriage House Classroom  |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
@@ -56,12 +56,12 @@
 | 10:30 | _Break_  |  | Tea and coffee |
 | 10:45 | _Tutorial:_ [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina <br> Co: Shane | Carriage House Classroom  |
 | 11:30 | Lunch   |  | McCrary Dining Hall   |
-| 12:45 | _Tutorial:_ [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Adina  |  Carriage House Classroom |
+| 12:45 | _Tutorial:_ [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Paul  |  Carriage House Classroom |
 | 13:15 | _Lecture:_ [Slides](https://github.com/edamame-course/2018-Tutorials/blob/master/Intro_R_RStudio/Slides.pdf) _Tutorial:_ [Intro R and RStudio](https://github.com/edamame-course/2018-Tutorials/blob/master/Intro_R_RStudio/R_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 14:00 | _Break_  |  | Stretch! |
 | 14:15 | _Tutorial:_ [Data visualization ](https://github.com/edamame-course/2018-Tutorials/blob/master/data_visualization/data_visualization_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
-| 17:00 |  _Office hours (optional):_ Amplicon sequencing  | Tomas | Carriage House Classroom |
+| 17:00 |  _Office hours (optional):_ [Amplicon sequencing](https://github.com/edamame-course/2018-Tutorials/raw/master/lectures/Day4_MetataxonomicsAmplicons.pdf)  | Tomas | Carriage House Classroom |
 | 18:00 | Dinner  |  | McCrary Dining Hall   |
 | 19:00 | _Evening Lecture_: Dr. Ashley Shade, Michigan State University |  | Carriage House Classroom   |
 | 20:00 | Evening firepit | | outside Carriage House   |
