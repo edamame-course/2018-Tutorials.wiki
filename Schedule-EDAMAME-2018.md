@@ -70,7 +70,7 @@
 | Time | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 09:00 | _Lecture:_ [Slides](http://bit.ly/EDAMAME_mothur_2017) <br> _Tutorial:_ [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss  | Carriage House Classroom |
+| 09:00 | _Lecture:_ [Slides](http://www.academichermit.com/talks/2018_06_27_EDAMAME.html#1) <br> _Tutorial:_ [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss  | Carriage House Classroom |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_  [mothur](https://mothur.org/wiki/EDAMAME) | Pat Schloss | Carriage House Classroom  |
 | 11:30 | Lunch   | | McCrary Dining Hall   |
