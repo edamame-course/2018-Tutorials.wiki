@@ -56,7 +56,8 @@
 | 10:30 | _Break_  |  | Tea and coffee |
 | 10:45 | _Tutorial:_ [Fetching data from NCBI](http://blast-tutorial.readthedocs.io/en/latest/ncbi/index.html) | Adina <br> Co: Shane | Carriage House Classroom  |
 | 11:30 | Lunch   |  | McCrary Dining Hall   |
-| 12:45 | _Lecture:_ [Slides](https://github.com/edamame-course/2018-Tutorials/blob/master/Intro_R_RStudio/Slides.pdf) _Tutorial:_ [Intro R and RStudio](https://github.com/edamame-course/2018-Tutorials/blob/master/Intro_R_RStudio/R_tutorial.md) | Taylor  |  Carriage House Classroom |
+| 12:45 | _Tutorial:_ [Moving Data To and Fro EC2](http://ec2-tutorials.readthedocs.io/en/latest/transfer-data.html) |  Adina  |  Carriage House Classroom |
+| 13:15 | _Lecture:_ [Slides](https://github.com/edamame-course/2018-Tutorials/blob/master/Intro_R_RStudio/Slides.pdf) _Tutorial:_ [Intro R and RStudio](https://github.com/edamame-course/2018-Tutorials/blob/master/Intro_R_RStudio/R_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 14:00 | _Break_  |  | Stretch! |
 | 14:15 | _Tutorial:_ [Data visualization ](https://github.com/edamame-course/2018-Tutorials/blob/master/data_visualization/data_visualization_tutorial.md) | Taylor  |  Carriage House Classroom |
 | 16:00 | Afternoon Break |  | Swim! |
