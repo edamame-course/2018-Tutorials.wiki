@@ -85,7 +85,7 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 08:30 | _Lecture_: [Comparative and within-sample diversity](https://github.com/edamame-course/2018-Tutorials/lectures/2018_06_28_Shade_Diversity.pdf) <br> _Paper:_ [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) <br> _Paper:_ [Bray-Curtis Ordination 1957]() <br> _Cool Activity!_ [Make your own ordination]()| Ashley  | Carriage House Classroom   |
+| 08:30 | _Lecture_: [Comparative and within-sample diversity](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/2018_06_28_Shade_Diversity.pdf) <br> _Paper:_ [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) <br> _Paper:_ [Bray-Curtis 1957](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/BrayCurtis1957_v2.pdf) <br> _Cool Activity!_ [Make your own ordination](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/CandyOrdination_ClassSheet.pdf)| Ashley  | Carriage House Classroom   |
 | 09:30 | _Tutorial:_ [Intro ecological analysis in R](https://github.com/edamame-course/Jones_R_Files) | Stuart Jones  |  Carriage House Classroom |
 | 10:30 | _Break_  |  |   |
 |10:45 | _Tutorial:_ More R | Stuart Jones | Carriage House Classroom   |
