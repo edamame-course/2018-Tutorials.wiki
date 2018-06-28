@@ -85,18 +85,21 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 08:30 | _Lecture_: [Comparative and within-sample diversity](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/2018_06_28_Shade_Diversity.pdf) <br> _Paper:_ [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) <br> _Paper:_ [Bray-Curtis 1957](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/BrayCurtis1957_v2.pdf) <br> _Cool Activity!_ [Make your own ordination](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/CandyOrdination_ClassSheet.pdf)| Ashley  | Carriage House Classroom   |
+| 08:30 | Group photo |  | Meet outside Carriage House |
+| 08:45 | _Lecture_: [Comparative and within-sample diversity](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/2018_06_28_Shade_Diversity.pdf) <br> _Paper:_ [Diversity is not the answer](http://www.nature.com/ismej/journal/v11/n1/full/ismej2016118a.html) <br> _Paper:_ [Bray-Curtis 1957](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/BrayCurtis1957_v2.pdf) <br> _Cool Activity!_ [Make your own ordination](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/CandyOrdination_ClassSheet.pdf)| Ashley  | Carriage House Classroom   |
 | 09:30 | _Tutorial:_ [Intro ecological analysis in R](https://github.com/edamame-course/Jones_R_Files) | Stuart Jones  |  Carriage House Classroom |
 | 10:30 | _Break_  |  |   |
 |10:45 | _Tutorial:_ More R | Stuart Jones | Carriage House Classroom   |
 | 11:30 | Lunch   |  | McCrary Dining Hall   |
-| 12:45 | _Tutorial:_ Even more R! | Stuart Jones   | Carriage House Classroom   |
-| 16:00 | Group photo |  | Meet outside Carriage House |
+| 12:40 | _Tutorial:_ Even more R! | Stuart Jones   | Carriage House Classroom   |
+| 14:00 | _Break_ |   |   |
+| 14:15 | _Tutorial:_ Even more R! | Stuart Jones   | Carriage House Classroom   |
+| 16:00 | _Break_ |   |   |
 | 16:15 | _Guest Lecture:_ Dr. Stuart Jones, University of Notre Dame |  |Carriage House Classroom  |
 | 17:15 | Afternoon break |  | Volleyball! |
 | 18:00 | Dinner |  | McCrary Dining Hall or Kalamazoo  |
 | 19:00 |  _Office hours (optional):_ Advanced ecological stats   | Ashley | Carriage House Classroom |
-| 21:00 | Evening firepit/ Kalamazoo |  |    |
+| 21:00 | Evening firepit |  |  outside Carriage House  |
 
 #### <a name="26"></a> Friday 29 June 2018
 | Time       | Activity        | Instructor(s) | Location  |
