@@ -95,8 +95,7 @@
 | 14:00 | _Break_ |   |   |
 | 14:15 | _Tutorial:_ Even more R! | Stuart Jones   | Carriage House Classroom   |
 | 16:00 | _Break_ |   |   |
-| 16:15 | _Guest Lecture:_ Dr. Stuart Jones, University of Notre Dame |  |Carriage House Classroom  |
-| 17:15 | Afternoon break |  | Volleyball! |
+| 17:00 | _Guest Lecture:_ Dr. Stuart Jones, University of Notre Dame |  |Carriage House Classroom  |
 | 18:00 | Dinner |  | McCrary Dining Hall or Kalamazoo  |
 | 19:00 |  _Office hours (optional):_ Advanced ecological stats   | Ashley | Carriage House Classroom |
 | 21:00 | Evening firepit |  |  outside Carriage House  |
