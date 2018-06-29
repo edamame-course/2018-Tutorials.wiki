@@ -105,7 +105,7 @@
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
 | 08:30 | _Power hour (optional):_  [Sequence variants analysis](https://github.com/edamame-course/2018-Tutorials/blob/master/lectures/SequenceVariantsAnalysis_EDAMAME_v3.pdf) |  | Carriage House Classroom |
-| 09:00 | _Discussion:_ [Slides](https://github.com/edamame-course/Metagenome/blob/master/metagenome_overview2018.pdf) <br>Sequencing workflows | Adina | Carriage House Classroom   |
+| 09:00 | _Discussion:_ Sequencing workflows | Adina | Carriage House Classroom   |
 | 10:00 | _Tutorial:_ [tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson <br> Co: Jared | Carriage House Classroom   |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
 | 10:45 | _Lecture:_ [Slides](https://github.com/edamame-course/Metagenome/blob/master/metagenome_overview2018.pdf) <br> _Tutorial:_  [metaG sequencing pre-processing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2018-06-29-metaG-sequencing-preprocessing.md) | Jin <br> Co: Jackson  |Carriage House Classroom   |
