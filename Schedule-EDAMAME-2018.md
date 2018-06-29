@@ -104,7 +104,7 @@
 | Time       | Activity        | Instructor(s) | Location  |
 | ------------- |:---------------------:| :-------------:| :-----:|
 | 08:00 | Breakfast |  | McCrary Dining Hall |
-| 08:30 | _Power hour (optional):_  Sequence variants analysis |  | McCrary Dining Hall |
+| 08:30 | _Power hour (optional):_  Sequence variants analysis |  | Carriage House Classroom |
 | 09:00 | _Discussion:_ Sequencing workflows | Adina | Carriage House Classroom   |
 | 10:00 | _Tutorial:_ [tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) | Jackson <br> Co: Jared | Carriage House Classroom   |
 | 10:30 | _Break_  |  | Tea and coffee, please   |
