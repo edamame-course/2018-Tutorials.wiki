@@ -120,7 +120,7 @@
 #### <a name="27"></a> Saturday 30 June 2018
 | Time       | Activity        |  Location  |
 | ------------- |:---------------------:|  :-----:|
-| 08:00 | Breakfast with Thea Whitman |  Carriage House Classroom  |
+| 08:00 | Breakfast with Thea Whitman |  McCrary Dining Hall  |
 | 09:00 | _Guest Lecture:_ Informal Q&A  with Jim Tiedje, Michigan State University | Carriage House Classroom |
 | 10:30 | _Break_  |  STRETCH  |
 | 10:45 | _Course Close Up:_ [Post-Assessment](https://docs.google.com/forms/d/1yIhXd2P9rBlLuQmhsw3T7Wh_tXxoJ1rslnergj5gIvo/edit) |  Carriage House Classroom |
